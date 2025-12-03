@@ -1,0 +1,20 @@
+**/target/
+**/.settings
+**/.classpath
+**/.project
+
+### IntelliJ IDEA ###
+**/.idea/*
+**/.idea/scopes/*
+**/*.iws
+**/*.iml
+**/*.ipr
+!.idea/codeStyles
+!.idea/saveactions_settings.xml
+!.idea/misc.xml
+!.idea/modules.xml
+!.idea/inspectionProfiles
+!.idea/runConfigurations
+!.idea/watcherTasks.xml
+!.idea/scopes/
+
